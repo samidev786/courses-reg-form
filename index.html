@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>NexusForm | Advanced Application</title>
+  <!-- Google Fonts + Font Awesome 6 (free icons) -->
+   <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<div class="form-container">
+  <div class="form-header">
+    <h1>✦ Enroll Now ✦</h1>
+  </div>
+
+  <form id="advancedForm" action="#" method="post">
+    <div class="form-grid">
+      <!-- NAME -->
+      <div class="input-group">
+        <label>FULL NAME</label>
+        <div class="input-wrapper">
+          <i class="fas fa-pen input-icon"></i>
+          <input type="text" name="fullname" placeholder="Alex Morgan" required id="name">
+        </div>
+      </div>
+
+      <!-- FATHER NAME -->
+      <div class="input-group">
+        <label>FATHER'S NAME</label>
+        <div class="input-wrapper">
+          <i class="fas fa-signature input-icon"></i>
+          <input type="text" name="fathername" placeholder="James Morgan" required id="f-name">
+        </div>
+      </div>
+
+      <!-- EMAIL -->
+      <div class="input-group">
+        <label>EMAIL ADDRESS</label>
+        <div class="input-wrapper">
+          <i class="fas fa-at input-icon"></i>
+          <input type="email" name="email" placeholder="hello@domain.com" id="email" required>
+        </div>
+      </div>
+
+      <!-- PHONE NUMBER -->
+      <div class="input-group">
+        <label>CONTACT NUMBER</label>
+        <div class="input-wrapper">
+          <i class="fas fa-phone-alt input-icon"></i>
+          <input type="tel" name="phone" placeholder="+92 300 1234567" required id="phone">
+        </div>
+      </div>
+
+      <!-- NATIONALITY -->
+      <div class="input-group">
+        <label>NATIONALITY</label>
+        <div class="input-wrapper">
+          <i class="fas fa-flag input-icon"></i>
+          <input type="text" name="nationality" placeholder="e.g., American, British, Pakistani" required id="nationality">
+        </div>
+      </div>
+
+      <!-- EDUCATION -->
+      <div class="input-group">
+        <label>EDUCATION</label>
+        <div class="input-wrapper">
+          <i class="fas fa-book-open input-icon"></i>
+          <input type="text" name="education" placeholder="Bachelor's / Master's / High School" required id="education">
+        </div>
+      </div>
+
+      <!-- COURSES (dropdown UI UX / GD) -->
+      <div class="input-group full-width">
+        <label>CHOOSE COURSE TRACK</label>
+        <div class="input-wrapper">
+          <i class="fas fa-code-branch input-icon"></i>
+          <select name="course" required id="courses">
+            <option disabled selected value="Select">— select your specialization —</option>
+            <option value="ui_ux">🎨 UI/UX Design (immersive)</option>
+            <option value="gd">🖌️ Graphic Design (GD) — pro track</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- submit button (full width) -->
+      <div class="full-width">
+        <button type="submit" class="submit-btn">
+          <i class="fas fa-paper-plane"></i> Submit Application
+          <i class="fas fa-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </form>
+  <div style="margin-top: 1.5rem; text-align: center; font-size: 0.7rem; color: #8A99B4; letter-spacing: 0.3px;">
+    <i class="fas fa-shield-alt"></i> all information is encrypted & secured
+  </div>
+</div>
+<script src="https://www.gstatic.com/firebasejs/12.12.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/12.12.1/firebase-database-compat.js"></script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+<script src="app.js"></script>
+</body>
+</html>
